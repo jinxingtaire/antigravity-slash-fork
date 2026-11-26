@@ -1,0 +1,14 @@
+{
+  "name": "conversation-fork",
+  "displayName": "会话 Fork 分支",
+  "description": "Antigravity 会话分支插件：通过 /fork 斜杠指令，从当前最新轮次或任意历史轮次快速分裂出新会话并继承完整上下文（可选 Git Worktree 隔离）。",
+  "version": "1.0.0",
+  "author": "jinxingtaire",
+  "repository": "https://github.com/jinxingtaire/antigravity-slash-fork",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/fork 基于当前进度探索另一种实现方案",
+    "/fork 从第 2 轮开始，换成另一套方案",
+    "/fork --worktree 尝试实验性重构"
+  ]
+}

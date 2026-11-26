@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "fork": {
+      "command": "bash",
+      "args": [
+        "${PLUGIN_ROOT}/bin/fork-server",
+        "--data_dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}
